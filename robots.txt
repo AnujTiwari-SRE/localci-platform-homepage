@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://anujtiwari-sre.github.io/localci-platform-homepage/sitemap.xml

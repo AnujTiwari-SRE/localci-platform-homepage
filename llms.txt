@@ -1,12 +1,11 @@
-# RevenueDesk
+# LocalCI Platform
 
-> Revenue operations for Indian services businesses: invoices, scheduled reminders, reconciliation and audit-ready ledgers.
+> Self-hosted CI by Ciago Technologies: pipelines, merge-request review and replay bundles running on your own machines — no CI minutes, no quotas. The platform half of a two-repo product; LocalCI (the local debugger and reviewer) works on its own, and so does the platform.
 
 ## Index
-- / — Overview dashboard
-- /dashboard — Revenue dashboard
-- /customers — Customers and invoices
-- /settings — Workspace settings
-- /landing — Product landing page
+- / — Product homepage: pipelines board, review surface, runner trust, quickstart
+- /showcase — Component showcase (the harness demo routes: dashboard, settings, landing patterns)
+
+Key facts: free; Windows, Linux and Mac; runners verify their LocalCI binary against the platform pin (v0.16.1); findings require evidence and model-only findings are severity-capped; no auto-approve.
 
 Note: llms.txt is an optional machine-readable index for AI and coding agents; it is not a search-ranking factor.
